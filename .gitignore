@@ -1,0 +1,16 @@
+Backend/.env
+Backend/venv/
+Backend/.venv/
+Backend/__pycache__/
+Backend/app/__pycache__/
+Backend/app/*/__pycache__/
+Backend/app/uploads/*
+!Backend/app/uploads/.gitkeep
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.db
+*.sqlite3
